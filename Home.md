@@ -1,7 +1,10 @@
 Welcome to the NopCommerce.Plugins.Payments.CheckMoneyOrder.Luminor wiki!
 
-Usage Sample
+## Usage Sample
+
 ![](https://1click.lv/github/nopcommerce/options.jpg)
 
-How to install
+
+## How to install
+
 ![](https://1click.lv/github/nopcommerce/plugins.jpg)
